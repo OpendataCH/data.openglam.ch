@@ -1,7 +1,7 @@
 ---
 schema: default
 title: 'Official bibliography of the Aargau Cantonal Library'
-organization: 'Naturmuseum Winterthur'
+organization: 'Aargau Cantonal Library'
 
 resources:
   - name: 'Official bibliography of the Aargau Cantonal Library'
